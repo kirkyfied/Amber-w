@@ -9,7 +9,10 @@ jobs:
 
       - name: Unzip src
         run: |
-          if [ -f src.zip ]; then
+          if [ -f src.zip.zip ]; then
+            unzip -o src.zip.zip
+            rm src.zip.zip
+          elif [ -f src.zip ]; then
             unzip -o src.zip
             rm src.zip
           fi
